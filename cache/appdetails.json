@@ -7924,5 +7924,70 @@
    "Full controller support",
    "Gamepad Recommended"
   ]
+ },
+ "2820800": {
+  "user_tags": [
+   "Horror",
+   "Indie",
+   "Driving",
+   "Thriller",
+   "Psychological Horror",
+   "Multiple Endings",
+   "Retro",
+   "Jump Scare"
+  ],
+  "name": "Night Bus",
+  "type": "game",
+  "developers": [
+   "Liquid Static Studio"
+  ],
+  "publishers": [
+   "Liquid Static Studio"
+  ],
+  "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2820800/header.jpg?t=1746402261",
+  "capsule_imagev5": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2820800/capsule_184x69.jpg?t=1746402261",
+  "tags": [
+   "Adventure",
+   "Indie",
+   "Single-player",
+   "Steam Achievements",
+   "Partial Controller Support"
+  ]
+ },
+ "3010850": {
+  "user_tags": [
+   "Female Protagonist",
+   "Action",
+   "Gore",
+   "Third-Person Shooter",
+   "Shooter",
+   "Multiplayer",
+   "Co-op Campaign",
+   "Co-op"
+  ],
+  "name": "Gears of War: E-Day",
+  "type": "game",
+  "developers": [
+   "The Coalition"
+  ],
+  "publishers": [
+   "Xbox Game Studios"
+  ],
+  "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3010850/1abb0c5ef76c14f463dd6e3964adb64f984237d2/header.jpg?t=1794241534",
+  "capsule_imagev5": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3010850/d0917fcdbf27faffb3380f6f67e71e90f84b7ed5/capsule_184x69.jpg?t=1794241534",
+  "tags": [
+   "Action",
+   "Adventure",
+   "Single-player",
+   "Multi-player",
+   "PvP",
+   "Online PvP",
+   "Co-op",
+   "Online Co-op",
+   "Cross-Platform Multiplayer",
+   "Steam Achievements",
+   "Full controller support",
+   "In-App Purchases"
+  ]
  }
 }
