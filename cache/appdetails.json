@@ -7989,5 +7989,35 @@
    "Full controller support",
    "In-App Purchases"
   ]
+ },
+ "1599020": {
+  "user_tags": [
+   "3D Platformer",
+   "Cute",
+   "Cartoony",
+   "Action-Adventure",
+   "Family Friendly",
+   "Puzzle",
+   "Third Person",
+   "Funny"
+  ],
+  "name": "Tinykin",
+  "type": "game",
+  "developers": [
+   "Splashteam"
+  ],
+  "publishers": [
+   "tinyBuild"
+  ],
+  "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1599020/header.jpg?t=1784211806",
+  "capsule_imagev5": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1599020/capsule_184x69.jpg?t=1784211806",
+  "tags": [
+   "Action",
+   "Adventure",
+   "Indie",
+   "Single-player",
+   "Steam Achievements",
+   "Full controller support"
+  ]
  }
 }
