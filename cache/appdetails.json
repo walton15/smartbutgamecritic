@@ -8019,5 +8019,42 @@
    "Steam Achievements",
    "Full controller support"
   ]
+ },
+ "2753970": {
+  "user_tags": [
+   "Beat 'em up",
+   "Arcade",
+   "Pixel Graphics",
+   "Superhero",
+   "Co-op",
+   "Side Scroller",
+   "Retro",
+   "Action"
+  ],
+  "name": "MARVEL Cosmic Invasion",
+  "type": "game",
+  "developers": [
+   "Tribute Games Inc."
+  ],
+  "publishers": [
+   "Dotemu",
+   "Gamirror Games"
+  ],
+  "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2753970/1ddb6ff382471f431fdfd1f28e95e0565633db1d/header.jpg?t=1795449529",
+  "capsule_imagev5": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2753970/80dddb5e9ce0ff4919a2ba57b59aee09f194f917/capsule_184x69.jpg?t=1795449529",
+  "tags": [
+   "Action",
+   "Adventure",
+   "Casual",
+   "Indie",
+   "Single-player",
+   "Multi-player",
+   "Co-op",
+   "Online Co-op",
+   "Shared/Split Screen Co-op",
+   "Shared/Split Screen",
+   "Cross-Platform Multiplayer",
+   "Steam Achievements"
+  ]
  }
 }
